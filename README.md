@@ -10,7 +10,7 @@
 
 ## Supporting The Module
 
-[![Discord](https://dcbadge.limes.pink/api/server/PzzUwU9gdz)](https://discord.gg/PzzUwU9gdz)
+[![Discord](https://dcbadge.limes.pink/api/server/PzzUwU9gdz)](https://3deathsaves.com/discord)
 
 ## Overview
 
@@ -64,5 +64,5 @@ The full settings reference is on the [Wiki](https://wiki.3deathsaves.com/vgmusi
 
 ## Support
 
-- [Discord](https://discord.gg/PzzUwU9gdz)
+- [Discord](https://3deathsaves.com/discord)
 - [Report a bug or request a feature](https://3deathsaves.com/report?module=vgmusic)
