@@ -1,8 +1,4 @@
-## New Features
-
-- Added a GM-only Music Configuration button to the actor sheet header on AppV2 and AppV1 sheets, which opens the Music Configuration window for that actor.
-
 ## Bug Fixes
 
-- The Calendaria now-playing indicator now shows "Resume music" for GMs while any music context is suppressed, and clicking it releases the most recently suppressed context, including custom sections.
-- The playlist name button tooltip in the Music Configuration window now reads "Open" instead of a raw localization key.
+- Deleting the playlist that is playing no longer makes the next music change fail. Previously music changes kept failing until the head GM reloaded.
+- Deleting the scene whose music is playing now stops its song, and music plays normally on the next scene. Previously the song kept playing, and every later music change failed with a "Scene id [...] does not exist" error until the head GM reloaded.

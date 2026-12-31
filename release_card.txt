@@ -1,7 +1,3 @@
-## New Features
-
-- Added a GM-only Music Configuration button to the actor sheet header.
-
 ## Bug Fixes
 
 - 2 bugs squashed
