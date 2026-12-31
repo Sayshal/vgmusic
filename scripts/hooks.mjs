@@ -89,6 +89,11 @@ function onDeleteCombat() {
   musicController.playCurrentTrack();
 }
 
+/** Handle scene deletion to stop its music */
+function onDeleteScene() {
+  musicController.playCurrentTrack();
+}
+
 /**
  * Handle combatant creation to refresh music
  * @param {object} combatant - The created combatant
@@ -275,6 +280,7 @@ export function registerHooks() {
   Hooks.on('deleteCombat', onDeleteCombat);
   Hooks.on('canvasReady', onCanvasReady);
   Hooks.on('updateScene', onUpdateScene);
+  Hooks.on('deleteScene', onDeleteScene);
   Hooks.on('updateActor', onUpdateActor);
   Hooks.on('updateToken', onUpdateToken);
   Hooks.on('createCombatant', onCreateCombatant);

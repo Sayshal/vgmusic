@@ -365,6 +365,7 @@ export class MusicController {
    * @param {PlaylistSound} [keep] - Sound to leave playing
    */
   async stopPlaylistSounds(playlist, keep) {
+    if (!game.playlists.has(playlist.id)) return;
     const updates = playlist.sounds.filter((s) => s.playing && s !== keep).map((s) => ({ _id: s.id, playing: false, pausedTime: null }));
     if (!updates.length) return;
     ATLAS.log(3, `Stopping ${updates.length} sound(s) in ${playlist.name}`);
@@ -376,8 +377,8 @@ export class MusicController {
    * @param {Document} entity - Entity to save data to
    */
   async savePlaylistData(entity) {
-    if (entity instanceof Combat && !game.combats.get(entity.id)) return;
-    if (!this.currentTrack || !entity || !ATLAS.isPrimaryGM) return;
+    if (!entity?.collection?.has(entity.id)) return;
+    if (!this.currentTrack || !ATLAS.isPrimaryGM) return;
     const track = this.currentTrack;
     const flagData = { id: track.parent.id, trackId: track.id, start: (track.sound?.currentTime ?? 0) % (track.sound?.duration ?? 100) };
     await entity.setFlag(MODULE.ID, `playlist.${track.parent.id}.${track.id}`, flagData);
